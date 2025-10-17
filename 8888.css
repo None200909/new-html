@@ -1,0 +1,122 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f9fafb;
+  color: #1f2937;
+}
+
+/* Header */
+header {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #facc15;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #e0f2fe;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #1d4ed8;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #334155;
+}
+
+/* Artikel */
+.articles {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.articles article {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 4px solid #1e3a8a;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.articles h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.articles h2 a {
+  text-decoration: none;
+  color: #1e3a8a;
+}
+
+.articles h2 a:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.articles p {
+  color: #475569;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e3a8a;
+  color: white;
+}
+
+footer {
+    text-align: center;
+    background: #475569;
+    color: darkblue;
+    padding-bottom: 0cqw;
+
+
+
+
+}
+
+
+.okol {
+    text-align: center;
+    margin-left: 35rem;
+}
+
+.poi {
+    
+border-top: #475569 solid 1px;
+
+}
